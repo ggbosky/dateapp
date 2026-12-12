@@ -67,7 +67,6 @@ export default function App() {
   const back = () => go(stepIndex > 0 ? STEPS[stepIndex - 1] : 'intro');
 
   const handleUpload = async (files) => {
-    const captions = c.uploadCaptions;
     const fresh = [];
     for (const file of files) {
       try {
@@ -75,8 +74,6 @@ export default function App() {
         fresh.push({
           id: `up-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
           src,
-          caption: captions[Math.floor(Math.random() * captions.length)],
-          note: 'Nahráno právě teď',
           uploaded: true,
         });
       } catch {

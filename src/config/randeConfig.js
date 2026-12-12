@@ -38,45 +38,19 @@ export const randeConfig = {
     {
       id: 'verca-chleba',
       src: '/photos/verca-chleba.webp',
-      caption: 'Přistižena při činu: Verča vs. krajíc chleba 🍞',
-      note: 'Exkluzivní archivní snímek Verči',
     },
     {
       id: 'verca-rano',
       src: '/photos/verca-rano.webp',
-      caption: 'Pondělí, 7:02. Nemluvit, jen podat kafe ☕',
-      note: 'Kája si dovolil vybrat tuhle…',
     },
     {
       id: 'verca-meditace',
       src: '/photos/verca-meditace.webp',
-      caption: 'Hluboká meditace. Nebo spánek. Neví ani ona 😴',
-      note: 'Fotografie pořízená s nasazením života',
     },
     {
       id: 'verca-kamera',
       src: '/photos/verca-kamera.webp',
-      caption: 'Verča poprvé objevuje přední kameru 🤳',
-      note: 'Umělecké dílo, oceněno Kájou',
     },
-    {
-      // Ukázka záložního rámečku – fotka zatím neexistuje.
-      // Až ji nahraješ do /public/photos, prostě to bude fungovat.
-      id: 'verca-tajna',
-      src: '/photos/verca-tajna.jpg',
-      caption: 'Tahle fotka je tak trapná, že se zatím schovává 🙈',
-      note: 'Připravuje se…',
-    },
-  ],
-
-  // Popisky, které se náhodně přiřadí fotkám nahraným přímo v prohlížeči
-  uploadCaptions: [
-    'Čerstvý přírůstek do archivu trapasů 📸',
-    'Tohle Verča nikdy neměla vidět 🙈',
-    'Kája tvrdí, že je to jeho nejoblíbenější fotka',
-    'Momentka, kterou nelze odvidět 😂',
-    'Dokumentární snímek „Verča v divočině“',
-    'Exkluzivně: Verča, jak ji znají jen vyvolení',
   ],
 
   archive: {

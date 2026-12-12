@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Camera } from 'lucide-react';
 import { randeConfig } from '../config/randeConfig.js';
 
-export default function Polaroid({ photo, rotate = 0, className = '', compact = false, showNote = true, children }) {
+export default function Polaroid({ photo, rotate = 0, className = '', compact = false, children }) {
   const [failed, setFailed] = useState(!photo?.src);
 
   useEffect(() => {
@@ -11,7 +11,7 @@ export default function Polaroid({ photo, rotate = 0, className = '', compact = 
 
   return (
     <figure
-      className={`relative bg-white p-3 pb-4 shadow-polaroid transition-transform duration-300 ${compact ? 'rounded-md' : 'rounded-lg'} ${className}`}
+      className={`relative bg-white p-3 shadow-polaroid ${compact ? "pb-6" : "pb-10"} transition-transform duration-300 ${compact ? 'rounded-md' : 'rounded-lg'} ${className}`}
       style={{ transform: `rotate(${rotate}deg)` }}
     >
       {/* proužek „lepicí pásky“ */}
@@ -31,7 +31,7 @@ export default function Polaroid({ photo, rotate = 0, className = '', compact = 
         ) : (
           <img
             src={photo.src}
-            alt={photo.caption || 'Trapná fotka Verči'}
+            alt="Trapná fotka Verči"
             className="h-full w-full object-cover"
             loading="lazy"
             onError={() => setFailed(true)}
@@ -39,14 +39,6 @@ export default function Polaroid({ photo, rotate = 0, className = '', compact = 
         )}
         {children}
       </div>
-      {photo?.caption && (
-        <figcaption className={`mt-3 text-center font-hand leading-tight text-wine-700 ${compact ? 'text-base' : 'text-2xl'}`}>
-          {photo.caption}
-        </figcaption>
-      )}
-      {showNote && photo?.note && !compact && (
-        <p className="mt-1 text-center text-[11px] font-bold uppercase tracking-widest text-wine-500/60">{photo.note}</p>
-      )}
     </figure>
   );
 }
